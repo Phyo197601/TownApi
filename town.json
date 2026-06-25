@@ -1,0 +1,2642 @@
+[
+  {
+    "No": 1,
+    "Town": "ဥတ္တရသီရိ",
+    "District": "ဥတ္တရ",
+    "Division": "နပတ",
+    "Short": "ဥတရ",
+    "Code": 9
+  },
+  {
+    "No": 2,
+    "Town": "တပ်ကုန်း",
+    "District": "ဥတ္တရ",
+    "Division": "နပတ",
+    "Short": "တကန",
+    "Code": 9
+  },
+  {
+    "No": 3,
+    "Town": "လယ်ဝေး",
+    "District": "လယ်ဝေး",
+    "Division": "နပတ",
+    "Short": "လဝန",
+    "Code": 9
+  },
+  {
+    "No": 4,
+    "Town": "ဒက္ခိဏသီရိ",
+    "District": "လယ်ဝေး",
+    "Division": "နပတ",
+    "Short": "ဒခဏ",
+    "Code": 9
+  },
+  {
+    "No": 5,
+    "Town": "ပျဉ်းမနား",
+    "District": "ပျဉ်းမနား",
+    "Division": "နပတ",
+    "Short": "ပမန",
+    "Code": 9
+  },
+  {
+    "No": 6,
+    "Town": "ဇမ္ဗူသီရိ",
+    "District": "ပျဉ်းမနား",
+    "Division": "နပတ",
+    "Short": "ဇဗသ",
+    "Code": 9
+  },
+  {
+    "No": 7,
+    "Town": "ဇေယျာသီရိ",
+    "District": "ဇေယျာသီရိ",
+    "Division": "နပတ",
+    "Short": "ဇယသ",
+    "Code": 9
+  },
+  {
+    "No": 8,
+    "Town": "ပုဗ္ဗသီရိ",
+    "District": "ဇေယျာသီရိ",
+    "Division": "နပတ",
+    "Short": "ပဗသ",
+    "Code": 9
+  },
+  {
+    "No": 9,
+    "Town": "မြစ်ကြီးနား",
+    "District": "မြစ်ကြီးနား",
+    "Division": "ကချင်",
+    "Short": "မကန",
+    "Code": 1
+  },
+  {
+    "No": 10,
+    "Town": "ဝိုင်းမော်",
+    "District": "မြစ်ကြီးနား",
+    "Division": "ကချင်",
+    "Short": "ဝမန",
+    "Code": 1
+  },
+  {
+    "No": 11,
+    "Town": "အင်ဂျန်းယန်",
+    "District": "မြစ်ကြီးနား",
+    "Division": "ကချင်",
+    "Short": "အဂယ",
+    "Code": 1
+  },
+  {
+    "No": 12,
+    "Town": "မိုးညှင်း",
+    "District": "မိုးညှင်း",
+    "Division": "ကချင်",
+    "Short": "မညန",
+    "Code": 1
+  },
+  {
+    "No": 13,
+    "Town": "မိုးကောင်း",
+    "District": "မိုးညှင်း",
+    "Division": "ကချင်",
+    "Short": "မကတ",
+    "Code": 1
+  },
+  {
+    "No": 14,
+    "Town": "ဖားကန့်",
+    "District": "မိုးညှင်း",
+    "Division": "ကချင်",
+    "Short": "ဖကန",
+    "Code": 1
+  },
+  {
+    "No": 15,
+    "Town": "ဗန်းမော်",
+    "District": "ဗန်းမော်",
+    "Division": "ကချင်",
+    "Short": "ဗမန",
+    "Code": 1
+  },
+  {
+    "No": 16,
+    "Town": "မိုးမောက်",
+    "District": "ဗန်းမော်",
+    "Division": "ကချင်",
+    "Short": "မမန",
+    "Code": 1
+  },
+  {
+    "No": 17,
+    "Town": "မံစီ",
+    "District": "ဗန်းမော်",
+    "Division": "ကချင်",
+    "Short": "မစန",
+    "Code": 1
+  },
+  {
+    "No": 18,
+    "Town": "ရွှေကူ",
+    "District": "ဗန်းမော်",
+    "Division": "ကချင်",
+    "Short": "ရကန",
+    "Code": 1
+  },
+  {
+    "No": 19,
+    "Town": "ပူတာအို",
+    "District": "ပူတာအို",
+    "Division": "ကချင်",
+    "Short": "ပတအ",
+    "Code": 1
+  },
+  {
+    "No": 20,
+    "Town": "မချမ်းဘော",
+    "District": "ပူတာအို",
+    "Division": "ကချင်",
+    "Short": "မခဘ",
+    "Code": 1
+  },
+  {
+    "No": 21,
+    "Town": "နောင်မွန်",
+    "District": "ပူတာအို",
+    "Division": "ကချင်",
+    "Short": "နမန",
+    "Code": 1
+  },
+  {
+    "No": 22,
+    "Town": "ခေါင်လံဖူး",
+    "District": "ပူတာအို",
+    "Division": "ကချင်",
+    "Short": "ခလဖ",
+    "Code": 1
+  },
+  {
+    "No": 23,
+    "Town": "ဆွမ်ပရာဘွမ်",
+    "District": "ပူတာအို",
+    "Division": "ကချင်",
+    "Short": "ဆပဘ",
+    "Code": 1
+  },
+  {
+    "No": 24,
+    "Town": "တနိုင်း",
+    "District": "တနိုင်း",
+    "Division": "ကချင်",
+    "Short": "တနန",
+    "Code": 1
+  },
+  {
+    "No": 25,
+    "Town": "ချီဖွေ",
+    "District": "ချီဖွေ",
+    "Division": "ကချင်",
+    "Short": "ခဖန",
+    "Code": 1
+  },
+  {
+    "No": 26,
+    "Town": "ဆော့လော်",
+    "District": "ချီဖွေ",
+    "Division": "ကချင်",
+    "Short": "ဆလန",
+    "Code": 1
+  },
+  {
+    "No": 27,
+    "Town": "လွိုင်ကော်",
+    "District": "လွိုင်ကော်",
+    "Division": "ကယား",
+    "Short": "လကန",
+    "Code": 2
+  },
+  {
+    "No": 28,
+    "Town": "ရှားတော",
+    "District": "လွိုင်ကော်",
+    "Division": "ကယား",
+    "Short": "ရတန",
+    "Code": 2
+  },
+  {
+    "No": 29,
+    "Town": "ဘောလခဲ",
+    "District": "ဘောလခဲ",
+    "Division": "ကယား",
+    "Short": "ဘလခ",
+    "Code": 2
+  },
+  {
+    "No": 30,
+    "Town": "ဖားဆောင်း",
+    "District": "ဘောလခဲ",
+    "Division": "ကယား",
+    "Short": "ဖဆန",
+    "Code": 2
+  },
+  {
+    "No": 31,
+    "Town": "ဒီးမော့ဆို",
+    "District": "ဒီးမော့ဆို",
+    "Division": "ကယား",
+    "Short": "ဒမဆ",
+    "Code": 2
+  },
+  {
+    "No": 32,
+    "Town": "ဖရူဆို",
+    "District": "ဒီးမော့ဆို",
+    "Division": "ကယား",
+    "Short": "ဖရဆ",
+    "Code": 2
+  },
+  {
+    "No": 33,
+    "Town": "မယ်စဲ့",
+    "District": "မယ်စဲ့",
+    "Division": "ကယား",
+    "Short": "မစန",
+    "Code": 2
+  },
+  {
+    "No": 34,
+    "Town": "ဘားအံ",
+    "District": "ဘားအံ",
+    "Division": "ကရင်",
+    "Short": "ဘအန",
+    "Code": 3
+  },
+  {
+    "No": 35,
+    "Town": "လှိုင်းဘွဲ့",
+    "District": "ဘားအံ",
+    "Division": "ကရင်",
+    "Short": "လဘန",
+    "Code": 3
+  },
+  {
+    "No": 36,
+    "Town": "ကော့ကရိတ်",
+    "District": "ကော့ကရိတ်",
+    "Division": "ကရင်",
+    "Short": "ကကရ",
+    "Code": 3
+  },
+  {
+    "No": 37,
+    "Town": "မြဝတီ",
+    "District": "မြဝတီ",
+    "Division": "ကရင်",
+    "Short": "မဝတ",
+    "Code": 3
+  },
+  {
+    "No": 38,
+    "Town": "ဖာပွန်",
+    "District": "ဖာပွန်",
+    "Division": "ကရင်",
+    "Short": "ဖပန",
+    "Code": 3
+  },
+  {
+    "No": 39,
+    "Town": "သံတောင်ကြီး",
+    "District": "သံတောင်ကြီး",
+    "Division": "ကရင်",
+    "Short": "သတန",
+    "Code": 3
+  },
+  {
+    "No": 40,
+    "Town": "ကြာအင်းဆိပ်ကြီး",
+    "District": "ကြာအင်းဆိပ်ကြီး",
+    "Division": "ကရင်",
+    "Short": "ကဆက",
+    "Code": 3
+  },
+  {
+    "No": 41,
+    "Town": "ဟားခါး",
+    "District": "ဟားခါး",
+    "Division": "ချင်း",
+    "Short": "ဟခန",
+    "Code": 4
+  },
+  {
+    "No": 42,
+    "Town": "ထန်တလန်",
+    "District": "ဟားခါး",
+    "Division": "ချင်း",
+    "Short": "ထတလ",
+    "Code": 4
+  },
+  {
+    "No": 43,
+    "Town": "မင်းတပ်",
+    "District": "မင်းတပ်",
+    "Division": "ချင်း",
+    "Short": "မတန",
+    "Code": 4
+  },
+  {
+    "No": 44,
+    "Town": "ကန်ပက်လက်",
+    "District": "မင်းတပ်",
+    "Division": "ချင်း",
+    "Short": "ကပလ",
+    "Code": 4
+  },
+  {
+    "No": 45,
+    "Town": "ဖလမ်း",
+    "District": "ဖလမ်း",
+    "Division": "ချင်း",
+    "Short": "ဖလန",
+    "Code": 4
+  },
+  {
+    "No": 46,
+    "Town": "မတူပီ",
+    "District": "မတူပီ",
+    "Division": "ချင်း",
+    "Short": "မတပ",
+    "Code": 4
+  },
+  {
+    "No": 47,
+    "Town": "တီးတိန်",
+    "District": "တီးတိန်",
+    "Division": "ချင်း",
+    "Short": "တတန",
+    "Code": 4
+  },
+  {
+    "No": 48,
+    "Town": "တွန်းဇံ",
+    "District": "တီးတိန်",
+    "Division": "ချင်း",
+    "Short": "တဇန",
+    "Code": 4
+  },
+  {
+    "No": 49,
+    "Town": "ပလက်ဝ",
+    "District": "ပလက်ဝ",
+    "Division": "ချင်း",
+    "Short": "ပလဝ",
+    "Code": 4
+  },
+  {
+    "No": 50,
+    "Town": "မုံရွာ",
+    "District": "မုံရွာ",
+    "Division": "စစ်ကိုင်း",
+    "Short": "မရန",
+    "Code": 5
+  },
+  {
+    "No": 51,
+    "Town": "ဘုတလင်",
+    "District": "မုံရွာ",
+    "Division": "စစ်ကိုင်း",
+    "Short": "ဘတလ",
+    "Code": 5
+  },
+  {
+    "No": 52,
+    "Town": "အရာတော်",
+    "District": "မုံရွာ",
+    "Division": "စစ်ကိုင်း",
+    "Short": "အရတ",
+    "Code": 5
+  },
+  {
+    "No": 53,
+    "Town": "ချောင်းဦး",
+    "District": "မုံရွာ",
+    "Division": "စစ်ကိုင်း",
+    "Short": "ခဥတ",
+    "Code": 5
+  },
+  {
+    "No": 54,
+    "Town": "စစ်ကိုင်း",
+    "District": "စစ်ကိုင်း",
+    "Division": "စစ်ကိုင်း",
+    "Short": "စကန",
+    "Code": 5
+  },
+  {
+    "No": 55,
+    "Town": "မြင်းမူ",
+    "District": "စစ်ကိုင်း",
+    "Division": "စစ်ကိုင်း",
+    "Short": "မမတ",
+    "Code": 5
+  },
+  {
+    "No": 56,
+    "Town": "မြောင်",
+    "District": "စစ်ကိုင်း",
+    "Division": "စစ်ကိုင်း",
+    "Short": "မမန",
+    "Code": 5
+  },
+  {
+    "No": 57,
+    "Town": "ရွှေဘို",
+    "District": "ရွှေဘို",
+    "Division": "စစ်ကိုင်း",
+    "Short": "ရဘန",
+    "Code": 5
+  },
+  {
+    "No": 58,
+    "Town": "ခင်ဦး",
+    "District": "ရွှေဘို",
+    "Division": "စစ်ကိုင်း",
+    "Short": "ခဥန",
+    "Code": 5
+  },
+  {
+    "No": 59,
+    "Town": "ဝက်လက်",
+    "District": "ရွှေဘို",
+    "Division": "စစ်ကိုင်း",
+    "Short": "ဝလန",
+    "Code": 5
+  },
+  {
+    "No": 60,
+    "Town": "ကန့်ဘလူ",
+    "District": "ကန့်ဘလူ",
+    "Division": "စစ်ကိုင်း",
+    "Short": "ကဘလ",
+    "Code": 5
+  },
+  {
+    "No": 61,
+    "Town": "ကျွန်းလှ",
+    "District": "ကန့်ဘလူ",
+    "Division": "စစ်ကိုင်း",
+    "Short": "ကလန",
+    "Code": 5
+  },
+  {
+    "No": 62,
+    "Town": "ယင်းမာပင်",
+    "District": "ယင်းမာပင်",
+    "Division": "စစ်ကိုင်း",
+    "Short": "ယမပ",
+    "Code": 5
+  },
+  {
+    "No": 63,
+    "Town": "ကနီ",
+    "District": "ယင်းမာပင်",
+    "Division": "စစ်ကိုင်း",
+    "Short": "ကနန",
+    "Code": 5
+  },
+  {
+    "No": 64,
+    "Town": "ဆားလင်းကြီး",
+    "District": "ယင်းမာပင်",
+    "Division": "စစ်ကိုင်း",
+    "Short": "ဆလက",
+    "Code": 5
+  },
+  {
+    "No": 65,
+    "Town": "ပုလဲ",
+    "District": "ယင်းမာပင်",
+    "Division": "စစ်ကိုင်း",
+    "Short": "ပလန",
+    "Code": 5
+  },
+  {
+    "No": 66,
+    "Town": "တမူး",
+    "District": "တမူး",
+    "Division": "စစ်ကိုင်း",
+    "Short": "တမန",
+    "Code": 5
+  },
+  {
+    "No": 67,
+    "Town": "ကသာ",
+    "District": "ကသာ",
+    "Division": "စစ်ကိုင်း",
+    "Short": "ကသန",
+    "Code": 5
+  },
+  {
+    "No": 68,
+    "Town": "အင်းတော်",
+    "District": "ကသာ",
+    "Division": "စစ်ကိုင်း",
+    "Short": "အတန",
+    "Code": 5
+  },
+  {
+    "No": 69,
+    "Town": "ထီးချိုင့်",
+    "District": "ကသာ",
+    "Division": "စစ်ကိုင်း",
+    "Short": "ထခန",
+    "Code": 5
+  },
+  {
+    "No": 70,
+    "Town": "ဗန်းမောက်",
+    "District": "ကသာ",
+    "Division": "စစ်ကိုင်း",
+    "Short": "ဗမန",
+    "Code": 5
+  },
+  {
+    "No": 71,
+    "Town": "ကောလင်း",
+    "District": "ကောလင်း",
+    "Division": "စစ်ကိုင်း",
+    "Short": "ကလတ",
+    "Code": 5
+  },
+  {
+    "No": 72,
+    "Town": "ဝန်းသို",
+    "District": "ကောလင်း",
+    "Division": "စစ်ကိုင်း",
+    "Short": "ဝသန",
+    "Code": 5
+  },
+  {
+    "No": 73,
+    "Town": "ပင်လယ်ဘူး",
+    "District": "ကောလင်း",
+    "Division": "စစ်ကိုင်း",
+    "Short": "ပလဘ",
+    "Code": 5
+  },
+  {
+    "No": 74,
+    "Town": "ကလေး",
+    "District": "ကလေး",
+    "Division": "စစ်ကိုင်း",
+    "Short": "ကလထ",
+    "Code": 5
+  },
+  {
+    "No": 75,
+    "Town": "ကလေးဝ",
+    "District": "ကလေး",
+    "Division": "စစ်ကိုင်း",
+    "Short": "ကလဝ",
+    "Code": 5
+  },
+  {
+    "No": 76,
+    "Town": "မင်းကင်း",
+    "District": "ကလေး",
+    "Division": "စစ်ကိုင်း",
+    "Short": "မကန",
+    "Code": 5
+  },
+  {
+    "No": 77,
+    "Town": "မော်လိုက်",
+    "District": "မော်လိုက်",
+    "Division": "စစ်ကိုင်း",
+    "Short": "မလန",
+    "Code": 5
+  },
+  {
+    "No": 78,
+    "Town": "ဖောင်းပြင်",
+    "District": "မော်လိုက်",
+    "Division": "စစ်ကိုင်း",
+    "Short": "ဖပန",
+    "Code": 5
+  },
+  {
+    "No": 79,
+    "Town": "ခန္တီး",
+    "District": "ခန္တီး",
+    "Division": "စစ်ကိုင်း",
+    "Short": "ခနတ",
+    "Code": 5
+  },
+  {
+    "No": 80,
+    "Town": "လေရှီး",
+    "District": "ခန္တီး",
+    "Division": "စစ်ကိုင်း",
+    "Short": "လရန",
+    "Code": 5
+  },
+  {
+    "No": 81,
+    "Town": "လဟယ်",
+    "District": "ခန္တီး",
+    "Division": "စစ်ကိုင်း",
+    "Short": "လဟန",
+    "Code": 5
+  },
+  {
+    "No": 82,
+    "Town": "နန်းယွန်း",
+    "District": "ခန္တီး",
+    "Division": "စစ်ကိုင်း",
+    "Short": "နယန",
+    "Code": 5
+  },
+  {
+    "No": 83,
+    "Town": "ရေဦး",
+    "District": "ရေဦး",
+    "Division": "စစ်ကိုင်း",
+    "Short": "ရဥန",
+    "Code": 5
+  },
+  {
+    "No": 84,
+    "Town": "ဒီပဲယင်း",
+    "District": "ရေဦး",
+    "Division": "စစ်ကိုင်း",
+    "Short": "ဒပယ",
+    "Code": 5
+  },
+  {
+    "No": 85,
+    "Town": "တန့်ဆည်",
+    "District": "ရေဦး",
+    "Division": "စစ်ကိုင်း",
+    "Short": "တဆန",
+    "Code": 5
+  },
+  {
+    "No": 86,
+    "Town": "ဟုမ္မလင်း",
+    "District": "ဟုမ္မလင်း",
+    "Division": "စစ်ကိုင်း",
+    "Short": "ဟမလ",
+    "Code": 5
+  },
+  {
+    "No": 87,
+    "Town": "ထားဝယ်",
+    "District": "ထားဝယ်",
+    "Division": "တနင်္သာရီ",
+    "Short": "ထဝန",
+    "Code": 6
+  },
+  {
+    "No": 88,
+    "Town": "လောင်းလုံ",
+    "District": "ထားဝယ်",
+    "Division": "တနင်္သာရီ",
+    "Short": "လလန",
+    "Code": 6
+  },
+  {
+    "No": 89,
+    "Town": "သရက်ချောင်း",
+    "District": "ထားဝယ်",
+    "Division": "တနင်္သာရီ",
+    "Short": "သရခ",
+    "Code": 6
+  },
+  {
+    "No": 90,
+    "Town": "ရေဖြူ",
+    "District": "ထားဝယ်",
+    "Division": "တနင်္သာရီ",
+    "Short": "ရဖန",
+    "Code": 6
+  },
+  {
+    "No": 91,
+    "Town": "မြိတ်",
+    "District": "မြိတ်",
+    "Division": "တနင်္သာရီ",
+    "Short": "မမန",
+    "Code": 6
+  },
+  {
+    "No": 92,
+    "Town": "ကျွန်းစု",
+    "District": "မြိတ်",
+    "Division": "တနင်္သာရီ",
+    "Short": "ကစန",
+    "Code": 6
+  },
+  {
+    "No": 93,
+    "Town": "ပုလော",
+    "District": "မြိတ်",
+    "Division": "တနင်္သာရီ",
+    "Short": "ပလန",
+    "Code": 6
+  },
+  {
+    "No": 94,
+    "Town": "တနင်္သာရီ",
+    "District": "မြိတ်",
+    "Division": "တနင်္သာရီ",
+    "Short": "တသရ",
+    "Code": 6
+  },
+  {
+    "No": 95,
+    "Town": "ကော့သောင်း",
+    "District": "ကော့သောင်း",
+    "Division": "တနင်္သာရီ",
+    "Short": "ကသန",
+    "Code": 6
+  },
+  {
+    "No": 96,
+    "Town": "ဘုတ်ပြင်း",
+    "District": "ဘုတ်ပြင်း",
+    "Division": "တနင်္သာရီ",
+    "Short": "ဘပန",
+    "Code": 6
+  },
+  {
+    "No": 97,
+    "Town": "ပဲခူး",
+    "District": "ပဲခူး",
+    "Division": "ပဲခူး",
+    "Short": "ပခန",
+    "Code": 7
+  },
+  {
+    "No": 98,
+    "Town": "ကဝ",
+    "District": "ပဲခူး",
+    "Division": "ပဲခူး",
+    "Short": "ကဝန",
+    "Code": 7
+  },
+  {
+    "No": 99,
+    "Town": "ဝေါ",
+    "District": "ပဲခူး",
+    "Division": "ပဲခူး",
+    "Short": "ဝမန",
+    "Code": 7
+  },
+  {
+    "No": 100,
+    "Town": "သနပ်ပင်",
+    "District": "ပဲခူး",
+    "Division": "ပဲခူး",
+    "Short": "သနပ",
+    "Code": 7
+  },
+  {
+    "No": 101,
+    "Town": "တောင်ငူ",
+    "District": "တောင်ငူ",
+    "Division": "ပဲခူး",
+    "Short": "တငန",
+    "Code": 7
+  },
+  {
+    "No": 102,
+    "Town": "အုတ်တွင်း",
+    "District": "တောင်ငူ",
+    "Division": "ပဲခူး",
+    "Short": "အတန",
+    "Code": 7
+  },
+  {
+    "No": 103,
+    "Town": "ရေတာရှည်",
+    "District": "တောင်ငူ",
+    "Division": "ပဲခူး",
+    "Short": "ရတရ",
+    "Code": 7
+  },
+  {
+    "No": 104,
+    "Town": "ဖြူး",
+    "District": "တောင်ငူ",
+    "Division": "ပဲခူး",
+    "Short": "ဖမန",
+    "Code": 7
+  },
+  {
+    "No": 105,
+    "Town": "ထန်းတပင်",
+    "District": "တောင်ငူ",
+    "Division": "ပဲခူး",
+    "Short": "ထတပ",
+    "Code": 7
+  },
+  {
+    "No": 106,
+    "Town": "ပြည်",
+    "District": "ပြည်",
+    "Division": "ပဲခူး",
+    "Short": "ပမန",
+    "Code": 7
+  },
+  {
+    "No": 107,
+    "Town": "ပေါက်ခေါင်း",
+    "District": "ပြည်",
+    "Division": "ပဲခူး",
+    "Short": "ပခတ",
+    "Code": 7
+  },
+  {
+    "No": 108,
+    "Town": "ပန်းတောင်း",
+    "District": "ပြည်",
+    "Division": "ပဲခူး",
+    "Short": "ပတန",
+    "Code": 7
+  },
+  {
+    "No": 109,
+    "Town": "ရွှေတောင်",
+    "District": "ပြည်",
+    "Division": "ပဲခူး",
+    "Short": "ရတန",
+    "Code": 7
+  },
+  {
+    "No": 110,
+    "Town": "သာယာဝတီ",
+    "District": "သာယာဝတီ",
+    "Division": "ပဲခူး",
+    "Short": "သဝတ",
+    "Code": 7
+  },
+  {
+    "No": 111,
+    "Town": "လက်ပံတန်း",
+    "District": "သာယာဝတီ",
+    "Division": "ပဲခူး",
+    "Short": "လပတ",
+    "Code": 7
+  },
+  {
+    "No": 112,
+    "Town": "မင်းလှ",
+    "District": "သာယာဝတီ",
+    "Division": "ပဲခူး",
+    "Short": "မလန",
+    "Code": 7
+  },
+  {
+    "No": 113,
+    "Town": "မိုးညို",
+    "District": "သာယာဝတီ",
+    "Division": "ပဲခူး",
+    "Short": "မညန",
+    "Code": 7
+  },
+  {
+    "No": 114,
+    "Town": "အုတ်ဖို",
+    "District": "သာယာဝတီ",
+    "Division": "ပဲခူး",
+    "Short": "အဖန",
+    "Code": 7
+  },
+  {
+    "No": 115,
+    "Town": "ကြို့ပင်ကောက်",
+    "District": "သာယာဝတီ",
+    "Division": "ပဲခူး",
+    "Short": "ကပက",
+    "Code": 7
+  },
+  {
+    "No": 116,
+    "Town": "ညောင်လေးပင်",
+    "District": "ညောင်လေးပင်",
+    "Division": "ပဲခူး",
+    "Short": "ညလပ",
+    "Code": 7
+  },
+  {
+    "No": 117,
+    "Town": "ကျောက်တံခါး",
+    "District": "ညောင်လေးပင်",
+    "Division": "ပဲခူး",
+    "Short": "ကတခ",
+    "Code": 7
+  },
+  {
+    "No": 118,
+    "Town": "ဒိုက်ဦး",
+    "District": "ညောင်လေးပင်",
+    "Division": "ပဲခူး",
+    "Short": "ဒဥန",
+    "Code": 7
+  },
+  {
+    "No": 119,
+    "Town": "ရွှေကျင်",
+    "District": "ညောင်လေးပင်",
+    "Division": "ပဲခူး",
+    "Short": "ရကန",
+    "Code": 7
+  },
+  {
+    "No": 120,
+    "Town": "ကျောက်ကြီး",
+    "District": "ညောင်လေးပင်",
+    "Division": "ပဲခူး",
+    "Short": "ကကန",
+    "Code": 7
+  },
+  {
+    "No": 121,
+    "Town": "နတ္တလင်း",
+    "District": "နတ္တလင်း",
+    "Division": "ပဲခူး",
+    "Short": "နတလ",
+    "Code": 7
+  },
+  {
+    "No": 122,
+    "Town": "ဇီးကုန်း",
+    "District": "နတ္တလင်း",
+    "Division": "ပဲခူး",
+    "Short": "ဇကန",
+    "Code": 7
+  },
+  {
+    "No": 123,
+    "Town": "သဲကုန်း",
+    "District": "နတ္တလင်း",
+    "Division": "ပဲခူး",
+    "Short": "သကန",
+    "Code": 7
+  },
+  {
+    "No": 124,
+    "Town": "ပေါင်းတည်",
+    "District": "နတ္တလင်း",
+    "Division": "ပဲခူး",
+    "Short": "ပတတ",
+    "Code": 7
+  },
+  {
+    "No": 125,
+    "Town": "မကွေး",
+    "District": "မကွေး",
+    "Division": "မကွေး",
+    "Short": "မကန",
+    "Code": 8
+  },
+  {
+    "No": 126,
+    "Town": "တောင်တွင်းကြီး",
+    "District": "မကွေး",
+    "Division": "မကွေး",
+    "Short": "တတက",
+    "Code": 8
+  },
+  {
+    "No": 127,
+    "Town": "မြို့သစ်",
+    "District": "မကွေး",
+    "Division": "မကွေး",
+    "Short": "မသန",
+    "Code": 8
+  },
+  {
+    "No": 128,
+    "Town": "နတ်မောက်",
+    "District": "မကွေး",
+    "Division": "မကွေး",
+    "Short": "နမန",
+    "Code": 8
+  },
+  {
+    "No": 129,
+    "Town": "မင်းဘူး",
+    "District": "မင်းဘူး",
+    "Division": "မကွေး",
+    "Short": "မဘန",
+    "Code": 8
+  },
+  {
+    "No": 130,
+    "Town": "ပွင့်ဖြူ",
+    "District": "မင်းဘူး",
+    "Division": "မကွေး",
+    "Short": "ပဖန",
+    "Code": 8
+  },
+  {
+    "No": 131,
+    "Town": "ငဖဲ",
+    "District": "မင်းဘူး",
+    "Division": "မကွေး",
+    "Short": "ငဖန",
+    "Code": 8
+  },
+  {
+    "No": 132,
+    "Town": "စလင်း",
+    "District": "မင်းဘူး",
+    "Division": "မကွေး",
+    "Short": "စလန",
+    "Code": 8
+  },
+  {
+    "No": 133,
+    "Town": "စေတုတ္တရာ",
+    "District": "မင်းဘူး",
+    "Division": "မကွေး",
+    "Short": "စတရ",
+    "Code": 8
+  },
+  {
+    "No": 134,
+    "Town": "သရက်",
+    "District": "သရက်",
+    "Division": "မကွေး",
+    "Short": "သရန",
+    "Code": 8
+  },
+  {
+    "No": 135,
+    "Town": "ကံမ",
+    "District": "သရက်",
+    "Division": "မကွေး",
+    "Short": "ကမန",
+    "Code": 8
+  },
+  {
+    "No": 136,
+    "Town": "မင်းတုန်း",
+    "District": "သရက်",
+    "Division": "မကွေး",
+    "Short": "မတန",
+    "Code": 8
+  },
+  {
+    "No": 137,
+    "Town": "မင်းလှ",
+    "District": "သရက်",
+    "Division": "မကွေး",
+    "Short": "မလန",
+    "Code": 8
+  },
+  {
+    "No": 138,
+    "Town": "ပခုက္ကူ",
+    "District": "ပခုက္ကူ",
+    "Division": "မကွေး",
+    "Short": "ပခက",
+    "Code": 8
+  },
+  {
+    "No": 139,
+    "Town": "ရေစကြို",
+    "District": "ပခုက္ကူ",
+    "Division": "မကွေး",
+    "Short": "ရစက",
+    "Code": 8
+  },
+  {
+    "No": 140,
+    "Town": "မြိုင်",
+    "District": "ပခုက္ကူ",
+    "Division": "မကွေး",
+    "Short": "မမန",
+    "Code": 8
+  },
+  {
+    "No": 141,
+    "Town": "ပေါက်",
+    "District": "ပခုက္ကူ",
+    "Division": "မကွေး",
+    "Short": "ပမန",
+    "Code": 8
+  },
+  {
+    "No": 142,
+    "Town": "ဆိပ်ဖြူ",
+    "District": "ပခုက္ကူ",
+    "Division": "မကွေး",
+    "Short": "ဆဖန",
+    "Code": 8
+  },
+  {
+    "No": 143,
+    "Town": "ဂန့်ဂေါ",
+    "District": "ဂန့်ဂေါ",
+    "Division": "မကွေး",
+    "Short": "ဂဂန",
+    "Code": 8
+  },
+  {
+    "No": 144,
+    "Town": "ဆော",
+    "District": "ဂန့်ဂေါ",
+    "Division": "မကွေး",
+    "Short": "ဆမန",
+    "Code": 8
+  },
+  {
+    "No": 145,
+    "Town": "ထီးလင်း",
+    "District": "ဂန့်ဂေါ",
+    "Division": "မကွေး",
+    "Short": "ထလန",
+    "Code": 8
+  },
+  {
+    "No": 146,
+    "Town": "ချောက်",
+    "District": "ချောက်",
+    "Division": "မကွေး",
+    "Short": "ခမန",
+    "Code": 8
+  },
+  {
+    "No": 147,
+    "Town": "ရေနံချောင်း",
+    "District": "ချောက်",
+    "Division": "မကွေး",
+    "Short": "ရနခ",
+    "Code": 8
+  },
+  {
+    "No": 148,
+    "Town": "အောင်လံ",
+    "District": "အောင်လံ",
+    "Division": "မကွေး",
+    "Short": "အလန",
+    "Code": 8
+  },
+  {
+    "No": 149,
+    "Town": "ဆင်ပေါင်ဝဲ",
+    "District": "အောင်လံ",
+    "Division": "မကွေး",
+    "Short": "ဆပဝ",
+    "Code": 8
+  },
+  {
+    "No": 150,
+    "Town": "မဟာအောင်မြေ",
+    "District": "မဟာအောင်မြေ",
+    "Division": "မန္တလေး",
+    "Short": "မဟမ",
+    "Code": 9
+  },
+  {
+    "No": 151,
+    "Town": "ချမ်းအေးသာဇံ",
+    "District": "မဟာအောင်မြေ",
+    "Division": "မန္တလေး",
+    "Short": "ခအဇ",
+    "Code": 9
+  },
+  {
+    "No": 152,
+    "Town": "ချမ်းမြသာစည်",
+    "District": "မဟာအောင်မြေ",
+    "Division": "မန္တလေး",
+    "Short": "ခမစ",
+    "Code": 9
+  },
+  {
+    "No": 153,
+    "Town": "ပြည်ကြီးတံခွန်",
+    "District": "မဟာအောင်မြေ",
+    "Division": "မန္တလေး",
+    "Short": "ပကခ",
+    "Code": 9
+  },
+  {
+    "No": 154,
+    "Town": "ပြင်ဦးလွင်",
+    "District": "ပြင်ဦးလွင်",
+    "Division": "မန္တလေး",
+    "Short": "ပဥလ",
+    "Code": 9
+  },
+  {
+    "No": 155,
+    "Town": "ကျောက်ဆည်",
+    "District": "ကျောက်ဆည်",
+    "Division": "မန္တလေး",
+    "Short": "ကဆန",
+    "Code": 9
+  },
+  {
+    "No": 156,
+    "Town": "စဉ့်ကိုင်",
+    "District": "ကျောက်ဆည်",
+    "Division": "မန္တလေး",
+    "Short": "စကတ",
+    "Code": 9
+  },
+  {
+    "No": 157,
+    "Town": "မြစ်သား",
+    "District": "ကျောက်ဆည်",
+    "Division": "မန္တလေး",
+    "Short": "မသန",
+    "Code": 9
+  },
+  {
+    "No": 158,
+    "Town": "မြင်းခြံ",
+    "District": "မြင်းခြံ",
+    "Division": "မန္တလေး",
+    "Short": "မခန",
+    "Code": 9
+  },
+  {
+    "No": 159,
+    "Town": "တောင်သာ",
+    "District": "မြင်းခြံ",
+    "Division": "မန္တလေး",
+    "Short": "တသန",
+    "Code": 9
+  },
+  {
+    "No": 160,
+    "Town": "နွားထိုးကြီး",
+    "District": "မြင်းခြံ",
+    "Division": "မန္တလေး",
+    "Short": "နထက",
+    "Code": 9
+  },
+  {
+    "No": 161,
+    "Town": "ကျောက်ပန်းတောင်း",
+    "District": "ညောင်ဦး",
+    "Division": "မန္တလေး",
+    "Short": "ကပတ",
+    "Code": 9
+  },
+  {
+    "No": 162,
+    "Town": "ညောင်ဦး",
+    "District": "ညောင်ဦး",
+    "Division": "မန္တလေး",
+    "Short": "ညဥန",
+    "Code": 9
+  },
+  {
+    "No": 163,
+    "Town": "မိတ္ထီလာ",
+    "District": "မိတ္ထီလာ",
+    "Division": "မန္တလေး",
+    "Short": "မထလ",
+    "Code": 9
+  },
+  {
+    "No": 164,
+    "Town": "မလှိုင်",
+    "District": "မိတ္ထီလာ",
+    "Division": "မန္တလေး",
+    "Short": "မလန",
+    "Code": 9
+  },
+  {
+    "No": 165,
+    "Town": "သာစည်",
+    "District": "မိတ္ထီလာ",
+    "Division": "မန္တလေး",
+    "Short": "သစန",
+    "Code": 9
+  },
+  {
+    "No": 166,
+    "Town": "ဝမ်းတွင်း",
+    "District": "မိတ္ထီလာ",
+    "Division": "မန္တလေး",
+    "Short": "ဝတန",
+    "Code": 9
+  },
+  {
+    "No": 167,
+    "Town": "ရမည်းသင်း",
+    "District": "ရမည်းသင်း",
+    "Division": "မန္တလေး",
+    "Short": "ရမသ",
+    "Code": 9
+  },
+  {
+    "No": 168,
+    "Town": "ပျော်ဘွယ်",
+    "District": "ရမည်းသင်း",
+    "Division": "မန္တလေး",
+    "Short": "ပဘန",
+    "Code": 9
+  },
+  {
+    "No": 169,
+    "Town": "အမရပူရ",
+    "District": "အမရပူရ",
+    "Division": "မန္တလေး",
+    "Short": "အမရ",
+    "Code": 9
+  },
+  {
+    "No": 170,
+    "Town": "အောင်မြေသာစံ",
+    "District": "အောင်မြေသာစံ",
+    "Division": "မန္တလေး",
+    "Short": "အမဇ",
+    "Code": 9
+  },
+  {
+    "No": 171,
+    "Town": "ပုသိမ်ကြီး",
+    "District": "အောင်မြေသာစံ",
+    "Division": "မန္တလေး",
+    "Short": "ပသက",
+    "Code": 9
+  },
+  {
+    "No": 172,
+    "Town": "မတ္တရာ",
+    "District": "အောင်မြေသာစံ",
+    "Division": "မန္တလေး",
+    "Short": "မတရ",
+    "Code": 9
+  },
+  {
+    "No": 173,
+    "Town": "သပိတ်ကျင်း",
+    "District": "သပိတ်ကျင်း",
+    "Division": "မန္တလေး",
+    "Short": "သပက",
+    "Code": 9
+  },
+  {
+    "No": 174,
+    "Town": "မိုးကုတ်",
+    "District": "သပိတ်ကျင်း",
+    "Division": "မန္တလေး",
+    "Short": "မကန",
+    "Code": 9
+  },
+  {
+    "No": 175,
+    "Town": "စဉ့်ကူး",
+    "District": "သပိတ်ကျင်း",
+    "Division": "မန္တလေး",
+    "Short": "စကန",
+    "Code": 9
+  },
+  {
+    "No": 176,
+    "Town": "ငါန်းဇွန်",
+    "District": "တံတားဦး",
+    "Division": "မန္တလေး",
+    "Short": "ငဇန",
+    "Code": 9
+  },
+  {
+    "No": 177,
+    "Town": "တံတားဦး",
+    "District": "တံတားဦး",
+    "Division": "မန္တလေး",
+    "Short": "တတဥ",
+    "Code": 9
+  },
+  {
+    "No": 178,
+    "Town": "မော်လမြိုင်",
+    "District": "မော်လမြိုင်",
+    "Division": "မွန်",
+    "Short": "မလမ",
+    "Code": 10
+  },
+  {
+    "No": 179,
+    "Town": "ကျိုက်မရော",
+    "District": "မော်လမြိုင်",
+    "Division": "မွန်",
+    "Short": "ကမရ",
+    "Code": 10
+  },
+  {
+    "No": 180,
+    "Town": "ချောင်းဆုံ",
+    "District": "မော်လမြိုင်",
+    "Division": "မွန်",
+    "Short": "ခဆန",
+    "Code": 10
+  },
+  {
+    "No": 181,
+    "Town": "သံဖြူဇရပ်",
+    "District": "မော်လမြိုင်",
+    "Division": "မွန်",
+    "Short": "သဖရ",
+    "Code": 10
+  },
+  {
+    "No": 182,
+    "Town": "မုဒုံ",
+    "District": "မော်လမြိုင်",
+    "Division": "မွန်",
+    "Short": "မဒန",
+    "Code": 10
+  },
+  {
+    "No": 183,
+    "Town": "သထုံ",
+    "District": "သထုံ",
+    "Division": "မွန်",
+    "Short": "သထန",
+    "Code": 10
+  },
+  {
+    "No": 184,
+    "Town": "ပေါင်",
+    "District": "သထုံ",
+    "Division": "မွန်",
+    "Short": "ပမန",
+    "Code": 10
+  },
+  {
+    "No": 185,
+    "Town": "ရေး",
+    "District": "ရေး",
+    "Division": "မွန်",
+    "Short": "ရမန",
+    "Code": 10
+  },
+  {
+    "No": 186,
+    "Town": "ကျိုက်ထို",
+    "District": "ကျိုက်ထို",
+    "Division": "မွန်",
+    "Short": "ကထန",
+    "Code": 10
+  },
+  {
+    "No": 187,
+    "Town": "ဘီးလင်း",
+    "District": "ကျိုက်ထို",
+    "Division": "မွန်",
+    "Short": "ဘလန",
+    "Code": 10
+  },
+  {
+    "No": 188,
+    "Town": "စစ်တွေ",
+    "District": "စစ်တွေ",
+    "Division": "ရခိုင်",
+    "Short": "စတန",
+    "Code": 11
+  },
+  {
+    "No": 189,
+    "Town": "ပုဏ္ဏားကျွန်း",
+    "District": "စစ်တွေ",
+    "Division": "ရခိုင်",
+    "Short": "ပဏတ",
+    "Code": 11
+  },
+  {
+    "No": 190,
+    "Town": "ပေါက်တော",
+    "District": "စစ်တွေ",
+    "Division": "ရခိုင်",
+    "Short": "ပတန",
+    "Code": 11
+  },
+  {
+    "No": 191,
+    "Town": "ကျောက်တော်",
+    "District": "စစ်တွေ",
+    "Division": "ရခိုင်",
+    "Short": "ကတန",
+    "Code": 11
+  },
+  {
+    "No": 192,
+    "Town": "ရသေ့တောင်",
+    "District": "မြောက်ဦး",
+    "Division": "ရခိုင်",
+    "Short": "ရသတ",
+    "Code": 11
+  },
+  {
+    "No": 193,
+    "Town": "မြောက်ဦး",
+    "District": "မြောက်ဦး",
+    "Division": "ရခိုင်",
+    "Short": "မဥန",
+    "Code": 11
+  },
+  {
+    "No": 194,
+    "Town": "မင်းပြား",
+    "District": "မြောက်ဦး",
+    "Division": "ရခိုင်",
+    "Short": "မပန",
+    "Code": 11
+  },
+  {
+    "No": 195,
+    "Town": "မြေပုံ",
+    "District": "မြောက်ဦး",
+    "Division": "ရခိုင်",
+    "Short": "မပန",
+    "Code": 11
+  },
+  {
+    "No": 196,
+    "Town": "မောင်တော",
+    "District": "မောင်တော",
+    "Division": "ရခိုင်",
+    "Short": "မတန",
+    "Code": 11
+  },
+  {
+    "No": 197,
+    "Town": "ဘူးသီးတောင်",
+    "District": "မောင်တော",
+    "Division": "ရခိုင်",
+    "Short": "ဘသတ",
+    "Code": 11
+  },
+  {
+    "No": 198,
+    "Town": "ကျောက်ဖြူ",
+    "District": "ကျောက်ဖြူ",
+    "Division": "ရခိုင်",
+    "Short": "ကဖန",
+    "Code": 11
+  },
+  {
+    "No": 199,
+    "Town": "ရမ်းဗြဲ",
+    "District": "ကျောက်ဖြူ",
+    "Division": "ရခိုင်",
+    "Short": "ရဗန",
+    "Code": 11
+  },
+  {
+    "No": 200,
+    "Town": "သံတွဲ",
+    "District": "သံတွဲ",
+    "Division": "ရခိုင်",
+    "Short": "သတန",
+    "Code": 11
+  },
+  {
+    "No": 201,
+    "Town": "ဂွ",
+    "District": "သံတွဲ",
+    "Division": "ရခိုင်",
+    "Short": "ဂမန",
+    "Code": 11
+  },
+  {
+    "No": 202,
+    "Town": "အမ်း",
+    "District": "အမ်း",
+    "Division": "ရခိုင်",
+    "Short": "အမန",
+    "Code": 11
+  },
+  {
+    "No": 203,
+    "Town": "တောင်ကုတ်",
+    "District": "တောင်ကုတ်",
+    "Division": "ရခိုင်",
+    "Short": "တကန",
+    "Code": 11
+  },
+  {
+    "No": 204,
+    "Town": "မာန်အောင်",
+    "District": "တောင်ကုတ်",
+    "Division": "ရခိုင်",
+    "Short": "မအန",
+    "Code": 11
+  },
+  {
+    "No": 205,
+    "Town": "သင်္ဃန်းကျွန်း",
+    "District": "သင်္ဃန်းကျွန်း",
+    "Division": "ရန်ကုန်",
+    "Short": "သဃက",
+    "Code": 12
+  },
+  {
+    "No": 206,
+    "Town": "တ/ဥက္ကလာ",
+    "District": "သင်္ဃန်းကျွန်း",
+    "Division": "ရန်ကုန်",
+    "Short": "ဥကတ",
+    "Code": 12
+  },
+  {
+    "No": 207,
+    "Town": "ရန်ကင်း",
+    "District": "သင်္ဃန်းကျွန်း",
+    "Division": "ရန်ကုန်",
+    "Short": "ရကန",
+    "Code": 12
+  },
+  {
+    "No": 208,
+    "Town": "တာမွေ",
+    "District": "သင်္ဃန်းကျွန်း",
+    "Division": "ရန်ကုန်",
+    "Short": "တမန",
+    "Code": 12
+  },
+  {
+    "No": 209,
+    "Town": "အလုံ",
+    "District": "အလုံ",
+    "Division": "ရန်ကုန်",
+    "Short": "အလန",
+    "Code": 12
+  },
+  {
+    "No": 210,
+    "Town": "ကြည့်မြင်တိုင်",
+    "District": "အလုံ",
+    "Division": "ရန်ကုန်",
+    "Short": "ကမတ",
+    "Code": 12
+  },
+  {
+    "No": 211,
+    "Town": "စမ်းချောင်း",
+    "District": "အလုံ",
+    "Division": "ရန်ကုန်",
+    "Short": "စခမ",
+    "Code": 12
+  },
+  {
+    "No": 212,
+    "Town": "သန်လျင်",
+    "District": "သန်လျင်",
+    "Division": "ရန်ကုန်",
+    "Short": "သလန",
+    "Code": 12
+  },
+  {
+    "No": 213,
+    "Town": "ကျောက်တန်း",
+    "District": "သန်လျင်",
+    "Division": "ရန်ကုန်",
+    "Short": "ကတန",
+    "Code": 12
+  },
+  {
+    "No": 214,
+    "Town": "သုံးခွ",
+    "District": "သန်လျင်",
+    "Division": "ရန်ကုန်",
+    "Short": "သခန",
+    "Code": 12
+  },
+  {
+    "No": 215,
+    "Town": "ခရမ်း",
+    "District": "သန်လျင်",
+    "Division": "ရန်ကုန်",
+    "Short": "ခရန",
+    "Code": 12
+  },
+  {
+    "No": 216,
+    "Town": "ကိုကိုးကျွန်း",
+    "District": "သန်လျင်",
+    "Division": "ရန်ကုန်",
+    "Short": "ကကက",
+    "Code": 12
+  },
+  {
+    "No": 217,
+    "Town": "အင်းစိန်",
+    "District": "အင်းစိန်",
+    "Division": "ရန်ကုန်",
+    "Short": "အစန",
+    "Code": 12
+  },
+  {
+    "No": 218,
+    "Town": "လှိုင်သာယာ/အရှေ့",
+    "District": "အင်းစိန်",
+    "Division": "ရန်ကုန်",
+    "Short": "လသရ",
+    "Code": 12
+  },
+  {
+    "No": 219,
+    "Town": "လှိုင်သာယာ/အနောက်",
+    "District": "အင်းစိန်",
+    "Division": "ရန်ကုန်",
+    "Short": "လသရ",
+    "Code": 12
+  },
+  {
+    "No": 220,
+    "Town": "တိုက်ကြီး",
+    "District": "တိုက်ကြီး",
+    "Division": "ရန်ကုန်",
+    "Short": "တကန",
+    "Code": 12
+  },
+  {
+    "No": 221,
+    "Town": "လှည်းကူး",
+    "District": "လှည်းကူး",
+    "Division": "ရန်ကုန်",
+    "Short": "လကန",
+    "Code": 12
+  },
+  {
+    "No": 222,
+    "Town": "မှော်ဘီ",
+    "District": "မှော်ဘီ",
+    "Division": "ရန်ကုန်",
+    "Short": "မဘန",
+    "Code": 12
+  },
+  {
+    "No": 223,
+    "Town": "ထန်းတပင်",
+    "District": "မှော်ဘီ",
+    "Division": "ရန်ကုန်",
+    "Short": "ထတပ",
+    "Code": 12
+  },
+  {
+    "No": 224,
+    "Town": "မင်္ဂလာဒုံ",
+    "District": "မင်္ဂလာဒုံ",
+    "Division": "ရန်ကုန်",
+    "Short": "မဂဒ",
+    "Code": 12
+  },
+  {
+    "No": 225,
+    "Town": "ရွှေပြည်သာ",
+    "District": "မင်္ဂလာဒုံ",
+    "Division": "ရန်ကုန်",
+    "Short": "ရပသ",
+    "Code": 12
+  },
+  {
+    "No": 226,
+    "Town": "ဗိုလ်တထောင်",
+    "District": "ဗိုလ်တထောင်",
+    "Division": "ရန်ကုန်",
+    "Short": "ဗတထ",
+    "Code": 12
+  },
+  {
+    "No": 227,
+    "Town": "ဒေါပုံ",
+    "District": "ဗိုလ်တထောင်",
+    "Division": "ရန်ကုန်",
+    "Short": "ဒပန",
+    "Code": 12
+  },
+  {
+    "No": 228,
+    "Town": "မင်္ဂလာတောင်ညွန့်",
+    "District": "ဗိုလ်တထောင်",
+    "Division": "ရန်ကုန်",
+    "Short": "မဂတ",
+    "Code": 12
+  },
+  {
+    "No": 229,
+    "Town": "ပုဇွန်တောင်",
+    "District": "ဗိုလ်တထောင်",
+    "Division": "ရန်ကုန်",
+    "Short": "ပဇတ",
+    "Code": 12
+  },
+  {
+    "No": 230,
+    "Town": "သာကေတ",
+    "District": "ဗိုလ်တထောင်",
+    "Division": "ရန်ကုန်",
+    "Short": "သကတ",
+    "Code": 12
+  },
+  {
+    "No": 231,
+    "Town": "ဒဂုံ/အရှေ့",
+    "District": "ဒဂုံမြို့သစ်",
+    "Division": "ရန်ကုန်",
+    "Short": "ဒဂရ",
+    "Code": 12
+  },
+  {
+    "No": 232,
+    "Town": "ဒဂုံ/တောင်",
+    "District": "ဒဂုံမြို့သစ်",
+    "Division": "ရန်ကုန်",
+    "Short": "ဒဂတ",
+    "Code": 12
+  },
+  {
+    "No": 233,
+    "Town": "ဒဂုံ/မြောက်",
+    "District": "ဒဂုံမြို့သစ်",
+    "Division": "ရန်ကုန်",
+    "Short": "ဒဂမ",
+    "Code": 12
+  },
+  {
+    "No": 234,
+    "Town": "ဒဂုံ/ဆိပ်ကမ်း",
+    "District": "ဒဂုံမြို့သစ်",
+    "Division": "ရန်ကုန်",
+    "Short": "ဒဂဆ",
+    "Code": 12
+  },
+  {
+    "No": 235,
+    "Town": "တွံတေး",
+    "District": "တွံတေး",
+    "Division": "ရန်ကုန်",
+    "Short": "တတန",
+    "Code": 12
+  },
+  {
+    "No": 236,
+    "Town": "ဆိပ်ကြီးခနောင်တို",
+    "District": "တွံတေး",
+    "Division": "ရန်ကုန်",
+    "Short": "ဆကခ",
+    "Code": 12
+  },
+  {
+    "No": 237,
+    "Town": "ဒလ",
+    "District": "တွံတေး",
+    "Division": "ရန်ကုန်",
+    "Short": "ဒလန",
+    "Code": 12
+  },
+  {
+    "No": 238,
+    "Town": "ကော့မှူး",
+    "District": "တွံတေး",
+    "Division": "ရန်ကုန်",
+    "Short": "ကမန",
+    "Code": 12
+  },
+  {
+    "No": 239,
+    "Town": "ကွမ်းခြံကုန်း",
+    "District": "တွံတေး",
+    "Division": "ရန်ကုန်",
+    "Short": "ကခက",
+    "Code": 12
+  },
+  {
+    "No": 240,
+    "Town": "ကျောက်တံတား",
+    "District": "ကျောက်တံတား",
+    "Division": "ရန်ကုန်",
+    "Short": "ကတတ",
+    "Code": 12
+  },
+  {
+    "No": 241,
+    "Town": "ပန်းဘဲတန်း",
+    "District": "ကျောက်တံတား",
+    "Division": "ရန်ကုန်",
+    "Short": "ပဘတ",
+    "Code": 12
+  },
+  {
+    "No": 242,
+    "Town": "လသာ",
+    "District": "ကျောက်တံတား",
+    "Division": "ရန်ကုန်",
+    "Short": "လသန",
+    "Code": 12
+  },
+  {
+    "No": 243,
+    "Town": "လမ်းမတော်",
+    "District": "ကျောက်တံတား",
+    "Division": "ရန်ကုန်",
+    "Short": "လမတ",
+    "Code": 12
+  },
+  {
+    "No": 244,
+    "Town": "ဒဂုံ",
+    "District": "ကျောက်တံတား",
+    "Division": "ရန်ကုန်",
+    "Short": "ဒဂန",
+    "Code": 12
+  },
+  {
+    "No": 245,
+    "Town": "မရမ်းကုန်း",
+    "District": "မရမ်းကုန်း",
+    "Division": "ရန်ကုန်",
+    "Short": "မရက",
+    "Code": 12
+  },
+  {
+    "No": 246,
+    "Town": "လှိုင်",
+    "District": "မရမ်းကုန်း",
+    "Division": "ရန်ကုန်",
+    "Short": "လမန",
+    "Code": 12
+  },
+  {
+    "No": 247,
+    "Town": "မ/ဥက္ကလာ",
+    "District": "မရမ်းကုန်း",
+    "Division": "ရန်ကုန်",
+    "Short": "ဥကမ",
+    "Code": 12
+  },
+  {
+    "No": 248,
+    "Town": "ကမာရွတ်",
+    "District": "ကမာရွတ်",
+    "Division": "ရန်ကုန်",
+    "Short": "ကမရ",
+    "Code": 12
+  },
+  {
+    "No": 249,
+    "Town": "ဗဟန်း",
+    "District": "ကမာရွတ်",
+    "Division": "ရန်ကုန်",
+    "Short": "ဗဟန",
+    "Code": 12
+  },
+  {
+    "No": 250,
+    "Town": "တောင်ကြီး",
+    "District": "တောင်ကြီး",
+    "Division": "ရှမ်း",
+    "Short": "တကန",
+    "Code": 13
+  },
+  {
+    "No": 251,
+    "Town": "ရပ်စောက်",
+    "District": "တောင်ကြီး",
+    "Division": "ရှမ်း",
+    "Short": "ရစန",
+    "Code": 13
+  },
+  {
+    "No": 252,
+    "Town": "ဟိုပုံး",
+    "District": "တောင်ကြီး",
+    "Division": "ရှမ်း",
+    "Short": "ဟပန",
+    "Code": 13
+  },
+  {
+    "No": 253,
+    "Town": "ဆီဆိုင်",
+    "District": "တောင်ကြီး",
+    "Division": "ရှမ်း",
+    "Short": "ဆဆန",
+    "Code": 13
+  },
+  {
+    "No": 254,
+    "Town": "ပင်းတယ",
+    "District": "တောင်ကြီး",
+    "Division": "ရှမ်း",
+    "Short": "ပတယ",
+    "Code": 13
+  },
+  {
+    "No": 255,
+    "Town": "ရွာငံ",
+    "District": "တောင်ကြီး",
+    "Division": "ရှမ်း",
+    "Short": "ရငန",
+    "Code": 13
+  },
+  {
+    "No": 256,
+    "Town": "ပင်လောင်း",
+    "District": "တောင်ကြီး",
+    "Division": "ရှမ်း",
+    "Short": "ပလန",
+    "Code": 13
+  },
+  {
+    "No": 257,
+    "Town": "လွိုင်လင်",
+    "District": "လွိုင်လင်",
+    "Division": "ရှမ်း",
+    "Short": "လလန",
+    "Code": 13
+  },
+  {
+    "No": 258,
+    "Town": "လဲချား",
+    "District": "လွိုင်လင်",
+    "Division": "ရှမ်း",
+    "Short": "လခန",
+    "Code": 13
+  },
+  {
+    "No": 259,
+    "Town": "မိုင်းကိုင်",
+    "District": "လွိုင်လင်",
+    "Division": "ရှမ်း",
+    "Short": "မကန",
+    "Code": 13
+  },
+  {
+    "No": 260,
+    "Town": "လင်းခေး",
+    "District": "လင်းခေး",
+    "Division": "ရှမ်း",
+    "Short": "လခန",
+    "Code": 13
+  },
+  {
+    "No": 261,
+    "Town": "မောက်မယ်",
+    "District": "လင်းခေး",
+    "Division": "ရှမ်း",
+    "Short": "မမန",
+    "Code": 13
+  },
+  {
+    "No": 262,
+    "Town": "မိုင်းပန်",
+    "District": "လင်းခေး",
+    "Division": "ရှမ်း",
+    "Short": "မပန",
+    "Code": 13
+  },
+  {
+    "No": 263,
+    "Town": "ကလော",
+    "District": "ကလော",
+    "Division": "ရှမ်း",
+    "Short": "ကလန",
+    "Code": 13
+  },
+  {
+    "No": 264,
+    "Town": "ညောင်ရွှေ",
+    "District": "ကလော",
+    "Division": "ရှမ်း",
+    "Short": "ညရန",
+    "Code": 13
+  },
+  {
+    "No": 265,
+    "Town": "ဖယ်ခုံ",
+    "District": "ကလော",
+    "Division": "ရှမ်း",
+    "Short": "ဖခန",
+    "Code": 13
+  },
+  {
+    "No": 266,
+    "Town": "နမ့်စန်",
+    "District": "နမ့်စန်",
+    "Division": "ရှမ်း",
+    "Short": "နစန",
+    "Code": 13
+  },
+  {
+    "No": 267,
+    "Town": "ကွန်ဟိန်း",
+    "District": "နမ့်စန်",
+    "Division": "ရှမ်း",
+    "Short": "ကဟန",
+    "Code": 13
+  },
+  {
+    "No": 268,
+    "Town": "မိုးနဲ",
+    "District": "နမ့်စန်",
+    "Division": "ရှမ်း",
+    "Short": "မနန",
+    "Code": 13
+  },
+  {
+    "No": 269,
+    "Town": "မိုင်းရှူး",
+    "District": "မိုင်းရှူး",
+    "Division": "ရှမ်း",
+    "Short": "မရန",
+    "Code": 13
+  },
+  {
+    "No": 270,
+    "Town": "ကျေးသီး",
+    "District": "မိုင်းရှူး",
+    "Division": "ရှမ်း",
+    "Short": "ကသန",
+    "Code": 13
+  },
+  {
+    "No": 271,
+    "Town": "တာချီလိတ်",
+    "District": "တာချီလိတ်",
+    "Division": "ရှမ်း",
+    "Short": "တခလ",
+    "Code": 13
+  },
+  {
+    "No": 272,
+    "Town": "မိုင်းဖြတ်",
+    "District": "တာချီလိတ်",
+    "Division": "ရှမ်း",
+    "Short": "မဖန",
+    "Code": 13
+  },
+  {
+    "No": 273,
+    "Town": "မိုင်းဆတ်",
+    "District": "မိုင်းဆတ်",
+    "Division": "ရှမ်း",
+    "Short": "မဆန",
+    "Code": 13
+  },
+  {
+    "No": 274,
+    "Town": "ကျိုင်းတုံ",
+    "District": "ကျိုင်းတုံ",
+    "Division": "ရှမ်း",
+    "Short": "ကတန",
+    "Code": 13
+  },
+  {
+    "No": 275,
+    "Town": "မိုင်းခတ်",
+    "District": "ကျိုင်းတုံ",
+    "Division": "ရှမ်း",
+    "Short": "မခန",
+    "Code": 13
+  },
+  {
+    "No": 276,
+    "Town": "မိုင်းပျဉ်း",
+    "District": "ကျိုင်းတုံ",
+    "Division": "ရှမ်း",
+    "Short": "မပန",
+    "Code": 13
+  },
+  {
+    "No": 277,
+    "Town": "မိုင်းယောင်း",
+    "District": "မိုင်းယောင်း",
+    "Division": "ရှမ်း",
+    "Short": "မယန",
+    "Code": 13
+  },
+  {
+    "No": 278,
+    "Town": "မိုင်းလား",
+    "District": "မိုင်းလား",
+    "Division": "ရှမ်း",
+    "Short": "မလန",
+    "Code": 13
+  },
+  {
+    "No": 279,
+    "Town": "မိုင်းယန်း",
+    "District": "မိုင်းယန်း",
+    "Division": "ရှမ်း",
+    "Short": "မယန",
+    "Code": 13
+  },
+  {
+    "No": 280,
+    "Town": "မိုင်းတုံ",
+    "District": "မိုင်းတုံ",
+    "Division": "ရှမ်း",
+    "Short": "မတန",
+    "Code": 13
+  },
+  {
+    "No": 281,
+    "Town": "မူဆယ်",
+    "District": "မူဆယ်",
+    "Division": "ရှမ်း",
+    "Short": "မဆန",
+    "Code": 13
+  },
+  {
+    "No": 282,
+    "Town": "နမ့်ခမ်း",
+    "District": "မူဆယ်",
+    "Division": "ရှမ်း",
+    "Short": "နခန",
+    "Code": 13
+  },
+  {
+    "No": 283,
+    "Town": "လောက်ကိုင်",
+    "District": "မူဆယ်",
+    "Division": "ရှမ်း",
+    "Short": "လကန",
+    "Code": 13
+  },
+  {
+    "No": 284,
+    "Town": "ကုန်းကြမ်း",
+    "District": "မူဆယ်",
+    "Division": "ရှမ်း",
+    "Short": "ကကန",
+    "Code": 13
+  },
+  {
+    "No": 285,
+    "Town": "လားရှိုး",
+    "District": "လားရှိုး",
+    "Division": "ရှမ်း",
+    "Short": "လရန",
+    "Code": 13
+  },
+  {
+    "No": 286,
+    "Town": "သိန်းနီ",
+    "District": "လားရှိုး",
+    "Division": "ရှမ်း",
+    "Short": "သနန",
+    "Code": 13
+  },
+  {
+    "No": 287,
+    "Town": "ကွမ်းလုံ",
+    "District": "လားရှိုး",
+    "Division": "ရှမ်း",
+    "Short": "ကလန",
+    "Code": 13
+  },
+  {
+    "No": 288,
+    "Town": "ကျောက်မဲ",
+    "District": "ကျောက်မဲ",
+    "Division": "ရှမ်း",
+    "Short": "ကမန",
+    "Code": 13
+  },
+  {
+    "No": 289,
+    "Town": "နောင်ချို",
+    "District": "ကျောက်မဲ",
+    "Division": "ရှမ်း",
+    "Short": "နခန",
+    "Code": 13
+  },
+  {
+    "No": 290,
+    "Town": "သီပေါ",
+    "District": "ကျောက်မဲ",
+    "Division": "ရှမ်း",
+    "Short": "သပန",
+    "Code": 13
+  },
+  {
+    "No": 291,
+    "Town": "နမ္မတူ",
+    "District": "ကျောက်မဲ",
+    "Division": "ရှမ်း",
+    "Short": "နမတ",
+    "Code": 13
+  },
+  {
+    "No": 292,
+    "Town": "နမ့်ဆန်",
+    "District": "ကျောက်မဲ",
+    "Division": "ရှမ်း",
+    "Short": "နဆန",
+    "Code": 13
+  },
+  {
+    "No": 293,
+    "Town": "မန်တုံ",
+    "District": "ကျောက်မဲ",
+    "Division": "ရှမ်း",
+    "Short": "မတန",
+    "Code": 13
+  },
+  {
+    "No": 294,
+    "Town": "မိုးမိတ်",
+    "District": "မိုးမိတ်",
+    "Division": "ရှမ်း",
+    "Short": "မမန",
+    "Code": 13
+  },
+  {
+    "No": 295,
+    "Town": "မဘိမ်း",
+    "District": "မိုးမိတ်",
+    "Division": "ရှမ်း",
+    "Short": "မဘန",
+    "Code": 13
+  },
+  {
+    "No": 296,
+    "Town": "ဟိုပန်",
+    "District": "ဟိုပန်",
+    "Division": "ရှမ်း",
+    "Short": "ပဆခ",
+    "Code": 13
+  },
+  {
+    "No": 297,
+    "Town": "ပန်ဝိုင်",
+    "District": "ဟိုပန်",
+    "Division": "ရှမ်း",
+    "Short": "ပဝန",
+    "Code": 13
+  },
+  {
+    "No": 298,
+    "Town": "မိုင်းမော",
+    "District": "ဟိုပန်",
+    "Division": "ရှမ်း",
+    "Short": "မမန",
+    "Code": 13
+  },
+  {
+    "No": 299,
+    "Town": "မက်မန်း",
+    "District": "မက်မန်း",
+    "Division": "ရှမ်း",
+    "Short": "မမန",
+    "Code": 13
+  },
+  {
+    "No": 300,
+    "Town": "ပန်ဆန်းပန်ခမ်း",
+    "District": "မက်မန်း",
+    "Division": "ရှမ်း",
+    "Short": "ပဆန",
+    "Code": 13
+  },
+  {
+    "No": 301,
+    "Town": "နာဖန့်",
+    "District": "မက်မန်း",
+    "Division": "ရှမ်း",
+    "Short": "နဖန",
+    "Code": 13
+  },
+  {
+    "No": 302,
+    "Town": "တန့်ယန်း",
+    "District": "တန့်ယန်း",
+    "Division": "ရှမ်း",
+    "Short": "တယန",
+    "Code": 13
+  },
+  {
+    "No": 303,
+    "Town": "မိုင်းရယ်",
+    "District": "တန့်ယန်း",
+    "Division": "ရှမ်း",
+    "Short": "မရန",
+    "Code": 13
+  },
+  {
+    "No": 304,
+    "Town": "ကွတ်ခိုင်",
+    "District": "ကွတ်ခိုင်",
+    "Division": "ရှမ်း",
+    "Short": "ကခန",
+    "Code": 13
+  },
+  {
+    "No": 305,
+    "Town": "ပုသိမ်",
+    "District": "ပုသိမ်",
+    "Division": "ဧရာဝတီ",
+    "Short": "ပသန",
+    "Code": 14
+  },
+  {
+    "No": 306,
+    "Town": "ကန်ကြီးထောင့်",
+    "District": "ပုသိမ်",
+    "Division": "ဧရာဝတီ",
+    "Short": "ကကထ",
+    "Code": 14
+  },
+  {
+    "No": 307,
+    "Town": "သာပေါင်း",
+    "District": "ပုသိမ်",
+    "Division": "ဧရာဝတီ",
+    "Short": "သပန",
+    "Code": 14
+  },
+  {
+    "No": 308,
+    "Town": "ငပုတော",
+    "District": "ပုသိမ်",
+    "Division": "ဧရာဝတီ",
+    "Short": "ငပတ",
+    "Code": 14
+  },
+  {
+    "No": 309,
+    "Town": "ဟင်္သာတ",
+    "District": "ဟင်္သာတ",
+    "Division": "ဧရာဝတီ",
+    "Short": "ဟသတ",
+    "Code": 14
+  },
+  {
+    "No": 310,
+    "Town": "ဇလွန်",
+    "District": "ဟင်္သာတ",
+    "Division": "ဧရာဝတီ",
+    "Short": "ဇလန",
+    "Code": 14
+  },
+  {
+    "No": 311,
+    "Town": "လေးမျက်နှာ",
+    "District": "ဟင်္သာတ",
+    "Division": "ဧရာဝတီ",
+    "Short": "လမန",
+    "Code": 14
+  },
+  {
+    "No": 312,
+    "Town": "မြောင်းမြ",
+    "District": "မြောင်းမြ",
+    "Division": "ဧရာဝတီ",
+    "Short": "မမန",
+    "Code": 14
+  },
+  {
+    "No": 313,
+    "Town": "အိမ်မဲ",
+    "District": "မြောင်းမြ",
+    "Division": "ဧရာဝတီ",
+    "Short": "အမန",
+    "Code": 14
+  },
+  {
+    "No": 314,
+    "Town": "ဝါးခယ်မ",
+    "District": "မြောင်းမြ",
+    "Division": "ဧရာဝတီ",
+    "Short": "ဝခမ",
+    "Code": 14
+  },
+  {
+    "No": 315,
+    "Town": "လပွတ္တာ",
+    "District": "လပွတ္တာ",
+    "Division": "ဧရာဝတီ",
+    "Short": "လပတ",
+    "Code": 14
+  },
+  {
+    "No": 316,
+    "Town": "မော်လမြိုင်ကျွန်း",
+    "District": "လပွတ္တာ",
+    "Division": "ဧရာဝတီ",
+    "Short": "မမက",
+    "Code": 14
+  },
+  {
+    "No": 317,
+    "Town": "မအူပင်",
+    "District": "မအူပင်",
+    "Division": "ဧရာဝတီ",
+    "Short": "မအပ",
+    "Code": 14
+  },
+  {
+    "No": 318,
+    "Town": "ပန်းတနော်",
+    "District": "မအူပင်",
+    "Division": "ဧရာဝတီ",
+    "Short": "ပတန",
+    "Code": 14
+  },
+  {
+    "No": 319,
+    "Town": "ညောင်တုန်း",
+    "District": "မအူပင်",
+    "Division": "ဧရာဝတီ",
+    "Short": "ညတန",
+    "Code": 14
+  },
+  {
+    "No": 320,
+    "Town": "ဓနုဖြူ",
+    "District": "မအူပင်",
+    "Division": "ဧရာဝတီ",
+    "Short": "ဓနဖ",
+    "Code": 14
+  },
+  {
+    "No": 321,
+    "Town": "ဖျာပုံ",
+    "District": "ဖျာပုံ",
+    "Division": "ဧရာဝတီ",
+    "Short": "ဖပန",
+    "Code": 14
+  },
+  {
+    "No": 322,
+    "Town": "ဘိုကလေး",
+    "District": "ဖျာပုံ",
+    "Division": "ဧရာဝတီ",
+    "Short": "ဘကလ",
+    "Code": 14
+  },
+  {
+    "No": 323,
+    "Town": "ကျိုက်လတ်",
+    "District": "ဖျာပုံ",
+    "Division": "ဧရာဝတီ",
+    "Short": "ကလန",
+    "Code": 14
+  },
+  {
+    "No": 324,
+    "Town": "ဒေးဒရဲ",
+    "District": "ဖျာပုံ",
+    "Division": "ဧရာဝတီ",
+    "Short": "ဒဒရ",
+    "Code": 14
+  },
+  {
+    "No": 325,
+    "Town": "ကျုံပျော်",
+    "District": "ကျုံပျော်",
+    "Division": "ဧရာဝတီ",
+    "Short": "ကပန",
+    "Code": 14
+  },
+  {
+    "No": 326,
+    "Town": "ရေကြည်",
+    "District": "ကျုံပျော်",
+    "Division": "ဧရာဝတီ",
+    "Short": "ရကန",
+    "Code": 14
+  },
+  {
+    "No": 327,
+    "Town": "ကျောင်းကုန်း",
+    "District": "ကျုံပျော်",
+    "Division": "ဧရာဝတီ",
+    "Short": "ကကန",
+    "Code": 14
+  },
+  {
+    "No": 328,
+    "Town": "မြန်အောင်",
+    "District": "မြန်အောင်",
+    "Division": "ဧရာဝတီ",
+    "Short": "မအန",
+    "Code": 14
+  },
+  {
+    "No": 329,
+    "Town": "ကြံခင်း",
+    "District": "မြန်အောင်",
+    "Division": "ဧရာဝတီ",
+    "Short": "ကခန",
+    "Code": 14
+  },
+  {
+    "No": 330,
+    "Town": "အင်္ဂပူ",
+    "District": "မြန်အောင်",
+    "Division": "ဧရာဝတီ",
+    "Short": "အဂပ",
+    "Code": 14
+  }
+]
